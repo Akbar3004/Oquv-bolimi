@@ -4,16 +4,18 @@ import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
-    Wallet, TrendingUp, PiggyBank, PlusCircle, Users, ArrowUpRight,
+    Wallet, TrendingUp, PiggyBank, PlusCircle, Users, ArrowUpRight, ArrowDownLeft,
     LineChart as LineChartIcon, Sparkles,
 } from 'lucide-react';
 import {
     ResponsiveContainer, AreaChart, Area, BarChart, Bar, PieChart, Pie, Cell,
     XAxis, YAxis, CartesianGrid, Tooltip, Legend,
 } from 'recharts';
-import { useInvest, useTotals, useInvestorStats, useMonthlySeries, buildDemoData } from '../store';
+import { useInvest, useTotals, useInvestorStats, useMonthlySeries, buildDemoData, isWithdrawal } from '../store';
 import { fmtSom, fmtMoney, fmtCompact, fmtPct, monthLabel, monthLabelShort, CHART_COLORS, accentOf, fmtDate } from '../lib';
 import { Glass, StatCard, EmptyState, Btn, ChartTip, PageHead, Avatar, CHART_INK } from '../components/ui';
+import ExportMenu from '../components/ExportMenu';
+import { exportPortfolioExcel, exportPortfolioPDF } from '../reports';
 
 const PIE_LIMIT = 5; // undan ko'p investor "Boshqalar"ga birlashtiriladi
 
@@ -23,16 +25,16 @@ export default function InvestDashboard() {
     const stats = useInvestorStats();
     const series = useMonthlySeries();
 
-    // Ulushlar donuti: eng katta 5 ta + "Boshqalar"
+    // Ulushlar donuti: eng katta 5 ta + "Boshqalar" (sof kapital bo'yicha)
     const pieData = useMemo(() => {
-        const sorted = [...stats].filter((s) => s.deposited > 0).sort((a, b) => b.deposited - a.deposited);
+        const sorted = [...stats].filter((s) => s.netCapital > 0).sort((a, b) => b.netCapital - a.netCapital);
         const top = sorted.slice(0, PIE_LIMIT);
         const rest = sorted.slice(PIE_LIMIT);
-        const data = top.map((s, i) => ({ name: s.name, value: s.deposited, color: CHART_COLORS[i] }));
+        const data = top.map((s, i) => ({ name: s.name, value: s.netCapital, color: CHART_COLORS[i] }));
         if (rest.length) {
             data.push({
                 name: `Boshqalar (${rest.length})`,
-                value: rest.reduce((t, s) => t + s.deposited, 0),
+                value: rest.reduce((t, s) => t + s.netCapital, 0),
                 color: '#64748b',
             });
         }
@@ -42,11 +44,12 @@ export default function InvestDashboard() {
     // So'nggi amaliyotlar (depozit + foyda yozuvlari aralash)
     const activity = useMemo(() => {
         const deps = store.deposits.map((d) => ({
-            kind: 'deposit',
+            kind: isWithdrawal(d) ? 'withdrawal' : 'deposit',
             key: `d${d.id}`,
             date: d.date,
             title: store.investors.find((i) => i.id === d.investorId)?.name || '—',
-            sub: d.type === 'initial' ? 'Boshlang\'ich investitsiya' : 'Qo\'shimcha kiritildi',
+            sub: isWithdrawal(d) ? 'Pul yechib olindi'
+                : d.type === 'initial' ? 'Boshlang\'ich investitsiya' : 'Qo\'shimcha kiritildi',
             amount: d.amount,
         }));
         const profs = store.profits.map((p) => ({
@@ -85,14 +88,24 @@ export default function InvestDashboard() {
 
     return (
         <div className="space-y-6">
-            <PageHead title="Asosiy oyna" subtitle="Investitsiya portfelingizning umumiy ko'rinishi">
+            <PageHead title="Asosiy oyna" subtitle={`${store.activePortfolio.name} — umumiy ko'rinish`}>
+                <ExportMenu
+                    onExcel={() => exportPortfolioExcel({
+                        portfolioName: store.activePortfolio.name,
+                        totals, stats, profits: store.profits, deposits: store.deposits, investors: store.investors,
+                    })}
+                    onPdf={() => exportPortfolioPDF({
+                        portfolioName: store.activePortfolio.name,
+                        totals, stats, profits: store.profits, deposits: store.deposits, investors: store.investors,
+                    })}
+                />
                 <Link to="/investment/profits">
                     <Btn><TrendingUp className="w-4 h-4" /> Oylik foyda kiritish</Btn>
                 </Link>
             </PageHead>
 
             {/* KPI kartalar */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
                 <StatCard
                     title="Jami summa (balans)"
                     value={fmtSom(totals.totalBalance)}
@@ -128,6 +141,15 @@ export default function InvestDashboard() {
                     gradient={['#8b5cf6', '#7c3aed']}
                     glow="rgba(139,92,246,0.45)"
                     delay={0.18}
+                />
+                <StatCard
+                    title="Yechib olingan"
+                    value={fmtSom(totals.totalWithdrawn)}
+                    sub="Butun davr mobaynida"
+                    icon={ArrowDownLeft}
+                    gradient={['#f43f5e', '#be123c']}
+                    glow="rgba(244,63,94,0.45)"
+                    delay={0.24}
                 />
             </div>
 
@@ -166,7 +188,7 @@ export default function InvestDashboard() {
                                         wrapperStyle={{ fontSize: 12, color: '#8b94a7' }}
                                         formatter={(v) => <span style={{ color: '#a8b1c2' }}>{v}</span>}
                                     />
-                                    <Area type="monotone" dataKey="cumCapital" name="Kiritilgan kapital" stroke="#3b82f6" strokeWidth={2} fill="url(#gCap)" dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#0c1322' }} />
+                                    <Area type="monotone" dataKey="cumCapital" name="Sof kapital" stroke="#3b82f6" strokeWidth={2} fill="url(#gCap)" dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#0c1322' }} />
                                     <Area type="monotone" dataKey="cumProfit" name="Yig'ilgan foyda" stroke="#0da678" strokeWidth={2} fill="url(#gProf)" dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#0c1322' }} />
                                 </AreaChart>
                             </ResponsiveContainer>
@@ -202,7 +224,7 @@ export default function InvestDashboard() {
                                         <span className="w-2.5 h-2.5 rounded-[4px] shrink-0" style={{ background: d.color }} />
                                         <span className="text-slate-400 truncate flex-1">{d.name}</span>
                                         <span className="font-semibold text-white [font-variant-numeric:tabular-nums]">
-                                            {fmtPct((d.value / totals.totalDeposited) * 100, 1)}
+                                            {fmtPct((d.value / Math.max(1, totals.netCapital)) * 100, 1)}
                                         </span>
                                     </li>
                                 ))}
@@ -260,17 +282,24 @@ export default function InvestDashboard() {
                                         className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
                                             a.kind === 'profit'
                                                 ? 'bg-emerald-500/12 text-emerald-400'
-                                                : 'bg-blue-500/12 text-blue-400'
+                                                : a.kind === 'withdrawal'
+                                                    ? 'bg-rose-500/12 text-rose-400'
+                                                    : 'bg-blue-500/12 text-blue-400'
                                         }`}
                                     >
-                                        {a.kind === 'profit' ? <TrendingUp className="w-4 h-4" /> : <ArrowUpRight className="w-4 h-4" />}
+                                        {a.kind === 'profit' ? <TrendingUp className="w-4 h-4" />
+                                            : a.kind === 'withdrawal' ? <ArrowDownLeft className="w-4 h-4" />
+                                                : <ArrowUpRight className="w-4 h-4" />}
                                     </span>
                                     <div className="min-w-0 flex-1">
                                         <p className="text-[13px] font-semibold text-white truncate">{a.title}</p>
                                         <p className="text-[11px] text-slate-500 truncate">{a.sub} · {fmtDate(a.date)}</p>
                                     </div>
-                                    <span className={`text-[13px] font-bold [font-variant-numeric:tabular-nums] ${a.kind === 'profit' ? 'text-emerald-400' : 'text-slate-200'}`}>
-                                        +{fmtMoney(a.amount)}
+                                    <span className={`text-[13px] font-bold [font-variant-numeric:tabular-nums] ${
+                                        a.kind === 'profit' ? 'text-emerald-400'
+                                            : a.kind === 'withdrawal' ? 'text-rose-400' : 'text-slate-200'
+                                    }`}>
+                                        {a.kind === 'withdrawal' ? '-' : '+'}{fmtMoney(a.amount)}
                                     </span>
                                 </motion.li>
                             ))}
@@ -293,12 +322,13 @@ export default function InvestDashboard() {
                     </Link>
                 </div>
                 <div className="overflow-x-auto">
-                    <table className="w-full text-sm min-w-[640px]">
+                    <table className="w-full text-sm min-w-[720px]">
                         <thead>
                             <tr className="text-left text-[11px] uppercase tracking-wider text-slate-500 border-b border-white/[0.06]">
                                 <th className="pb-3 font-semibold">Investor</th>
                                 <th className="pb-3 font-semibold text-right">Kiritilgan</th>
                                 <th className="pb-3 font-semibold text-right">Qo'shimcha</th>
+                                <th className="pb-3 font-semibold text-right">Yechilgan</th>
                                 <th className="pb-3 font-semibold text-right">Foyda</th>
                                 <th className="pb-3 font-semibold text-right">Balans</th>
                                 <th className="pb-3 font-semibold text-right">Ulush</th>
@@ -315,6 +345,9 @@ export default function InvestDashboard() {
                                     </td>
                                     <td className="py-3 text-right text-slate-300 [font-variant-numeric:tabular-nums]">{fmtMoney(s.deposited)}</td>
                                     <td className="py-3 text-right text-slate-400 [font-variant-numeric:tabular-nums]">{fmtMoney(s.additional)}</td>
+                                    <td className="py-3 text-right [font-variant-numeric:tabular-nums]">
+                                        {s.withdrawn ? <span className="text-rose-400">-{fmtMoney(s.withdrawn)}</span> : <span className="text-slate-600">—</span>}
+                                    </td>
                                     <td className="py-3 text-right text-emerald-400 font-semibold [font-variant-numeric:tabular-nums]">+{fmtMoney(s.profit)}</td>
                                     <td className="py-3 text-right text-white font-bold [font-variant-numeric:tabular-nums]">{fmtMoney(s.balance)}</td>
                                     <td className="py-3 text-right">

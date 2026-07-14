@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { UserPlus, Users, Wallet, TrendingUp, ArrowUpRight, ChevronRight, Phone, PiggyBank } from 'lucide-react';
+import { UserPlus, Users, Wallet, TrendingUp, ArrowUpRight, ArrowDownLeft, ChevronRight, Phone, PiggyBank } from 'lucide-react';
 import { useInvest, useInvestorStats } from '../store';
 import { fmtMoney, fmtSom, fmtPct, accentOf, todayISO } from '../lib';
 import { Glass, Btn, Modal, Field, MoneyInput, inputCls, EmptyState, Avatar, PageHead, Tag, useToast } from '../components/ui';
@@ -15,6 +15,7 @@ export default function Investors() {
 
     const [addOpen, setAddOpen] = useState(false);
     const [depositFor, setDepositFor] = useState(null); // investor stat obyekti
+    const [withdrawFor, setWithdrawFor] = useState(null);
 
     return (
         <div className="space-y-6">
@@ -44,6 +45,7 @@ export default function Investors() {
                             delay={i * 0.05}
                             onOpen={() => navigate(`/investment/investors/${s.id}`)}
                             onDeposit={() => setDepositFor(s)}
+                            onWithdraw={() => setWithdrawFor(s)}
                         />
                     ))}
                 </div>
@@ -59,12 +61,17 @@ export default function Investors() {
                 onClose={() => setDepositFor(null)}
                 onSaved={(name) => toast(`${name} hisobiga summa kiritildi`)}
             />
+            <WithdrawModal
+                investor={withdrawFor}
+                onClose={() => setWithdrawFor(null)}
+                onSaved={(name) => toast(`${name} hisobidan pul yechildi`)}
+            />
         </div>
     );
 }
 
 // Shaxsiy investor kartasi — premium bank kartasi uslubida
-function InvestorCard({ stat, delay, onOpen, onDeposit }) {
+function InvestorCard({ stat, delay, onOpen, onDeposit, onWithdraw }) {
     const acc = accentOf(stat.index);
     return (
         <motion.div
@@ -112,19 +119,23 @@ function InvestorCard({ stat, delay, onOpen, onDeposit }) {
                     />
                 </div>
 
-                <div className="mt-4 grid grid-cols-3 gap-2 text-center">
+                <div className="mt-4 grid grid-cols-2 gap-2 text-center">
                     <MiniStat icon={Wallet} label="Kiritilgan" value={fmtMoney(stat.deposited)} />
                     <MiniStat icon={PiggyBank} label="Qo'shimcha" value={fmtMoney(stat.additional)} />
+                    <MiniStat icon={ArrowDownLeft} label="Yechilgan" value={stat.withdrawn ? `-${fmtMoney(stat.withdrawn)}` : '0'} danger={stat.withdrawn > 0} />
                     <MiniStat icon={TrendingUp} label="Foyda" value={`+${fmtMoney(stat.profit)}`} accent />
                 </div>
 
                 <div className="mt-4 flex gap-2" onClick={(e) => e.stopPropagation()}>
                     <Btn className="flex-1 !py-2 text-[13px]" onClick={onDeposit}>
-                        <ArrowUpRight className="w-4 h-4" /> Summa kiritish
+                        <ArrowUpRight className="w-4 h-4" /> Kiritish
+                    </Btn>
+                    <Btn variant="danger" className="!py-2 !px-3 text-[13px]" onClick={onWithdraw} title="Pul yechish">
+                        <ArrowDownLeft className="w-4 h-4" />
                     </Btn>
                     <Link to={`/investment/investors/${stat.id}`} className="flex-1">
                         <Btn variant="ghost" className="w-full !py-2 text-[13px]">
-                            Shaxsiy karta <ChevronRight className="w-4 h-4" />
+                            Karta <ChevronRight className="w-4 h-4" />
                         </Btn>
                     </Link>
                 </div>
@@ -133,11 +144,12 @@ function InvestorCard({ stat, delay, onOpen, onDeposit }) {
     );
 }
 
-function MiniStat({ icon: Icon, label, value, accent }) {
+function MiniStat({ icon: Icon, label, value, accent, danger }) {
+    const tone = accent ? 'text-emerald-400' : danger ? 'text-rose-400' : 'text-white';
     return (
         <div className="rounded-xl bg-white/[0.035] border border-white/[0.06] px-2 py-2.5">
-            <Icon className={`w-3.5 h-3.5 mx-auto mb-1 ${accent ? 'text-emerald-400' : 'text-slate-500'}`} />
-            <p className={`text-[12px] font-bold [font-variant-numeric:tabular-nums] truncate ${accent ? 'text-emerald-400' : 'text-white'}`}>{value}</p>
+            <Icon className={`w-3.5 h-3.5 mx-auto mb-1 ${accent ? 'text-emerald-400' : danger ? 'text-rose-400' : 'text-slate-500'}`} />
+            <p className={`text-[12px] font-bold [font-variant-numeric:tabular-nums] truncate ${tone}`}>{value}</p>
             <p className="text-[10px] text-slate-500 mt-0.5">{label}</p>
         </div>
     );
@@ -185,6 +197,65 @@ export function AddInvestorModal({ open, onClose, onSaved }) {
                 <div className="flex justify-end gap-2 pt-1">
                     <Btn type="button" variant="ghost" onClick={onClose}>Bekor qilish</Btn>
                     <Btn type="submit" disabled={!name.trim()}>Saqlash</Btn>
+                </div>
+            </form>
+        </Modal>
+    );
+}
+
+// --- Pul yechish modali ---
+export function WithdrawModal({ investor, onClose, onSaved }) {
+    const store = useInvest();
+    const [amount, setAmount] = useState(0);
+    const [date, setDate] = useState(todayISO());
+    const [note, setNote] = useState('');
+
+    // investor — useInvestorStats() natijasidagi obyekt (balance mavjud)
+    const maxAmount = investor?.balance || 0;
+    const tooMuch = amount > maxAmount;
+
+    const submit = (e) => {
+        e.preventDefault();
+        if (!investor || amount <= 0 || tooMuch) return;
+        store.addWithdrawal({ investorId: investor.id, amount, date, note });
+        onSaved?.(investor.name);
+        setAmount(0);
+        setNote('');
+        onClose();
+    };
+
+    return (
+        <Modal open={!!investor} onClose={onClose} title={investor ? `${investor.name} — pul yechish` : ''} icon={ArrowDownLeft}>
+            <form onSubmit={submit} className="space-y-4">
+                <div className="rounded-xl bg-white/[0.04] border border-white/[0.07] px-3.5 py-2.5 flex items-center justify-between text-sm">
+                    <span className="text-slate-400">Mavjud balans</span>
+                    <span className="font-bold text-white [font-variant-numeric:tabular-nums]">{fmtSom(maxAmount)}</span>
+                </div>
+                <Field label="Yechiladigan summa *">
+                    <MoneyInput value={amount} onChange={setAmount} autoFocus />
+                </Field>
+                {tooMuch && (
+                    <p className="text-xs font-medium text-rose-400 bg-rose-500/10 border border-rose-500/25 rounded-xl px-3.5 py-2.5">
+                        Summa mavjud balansdan ({fmtSom(maxAmount)}) oshib ketdi.
+                    </p>
+                )}
+                <div className="grid grid-cols-2 gap-3">
+                    <Field label="Sana">
+                        <input type="date" className={inputCls} value={date} onChange={(e) => setDate(e.target.value)} />
+                    </Field>
+                    <Field label="Izoh (ixtiyoriy)">
+                        <input className={inputCls} value={note} onChange={(e) => setNote(e.target.value)} placeholder="Masalan: oylik foyda" />
+                    </Field>
+                </div>
+                <p className="text-xs text-slate-500 leading-relaxed">
+                    Eslatma: yechilgan summa shu oyidan boshlab investor kapitalidan ayiriladi va
+                    keyingi oylardagi foyda taqsimotiga shunga mos ta'sir qiladi. Oldingi oylar tarixi o'zgarmaydi.
+                </p>
+                <div className="flex justify-end gap-2 pt-1">
+                    <Btn type="button" variant="ghost" onClick={onClose}>Bekor qilish</Btn>
+                    <Btn type="submit" variant="danger" disabled={amount <= 0 || tooMuch}>
+                        <ArrowDownLeft className="w-4 h-4" /> Pul yechish
+                    </Btn>
                 </div>
             </form>
         </Modal>
