@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { LayoutDashboard, BookOpen, GraduationCap, FileBarChart, Users, ChevronLeft, ChevronRight, Shield, LogOut } from 'lucide-react';
+import { LayoutDashboard, BookOpen, GraduationCap, FileBarChart, Users, ChevronLeft, ChevronRight, Shield, LogOut, TrendingUp } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import { useAuth, ROLES } from '../../contexts/AuthContext';
 import { RoleIcon } from '../ui/RoleIcon';
@@ -67,6 +67,18 @@ export default function Sidebar({ isOpen, setIsOpen }) {
                         </NavLink>
                     ))}
                 </nav>
+
+                {/* Investitsiya platformasi — alohida modul */}
+                <NavLink
+                    to="/investment"
+                    className="mt-3 flex items-center gap-3 px-3 py-3 rounded-lg text-emerald-400 hover:bg-emerald-500/10 transition-colors border border-emerald-500/20"
+                    title="Investitsiya"
+                >
+                    <TrendingUp size={20} className="flex-shrink-0" />
+                    <span className={`whitespace-nowrap transition-opacity duration-300 overflow-hidden ${isOpen ? 'opacity-100 w-auto' : 'opacity-0 w-0 md:hidden'}`}>
+                        Investitsiya
+                    </span>
+                </NavLink>
 
                 <div className="mt-auto space-y-2">
                     {/* Logout Button */}
