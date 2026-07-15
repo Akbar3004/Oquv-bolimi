@@ -1,0 +1,3816 @@
+{
+ "meta": {
+  "yil": 2025,
+  "tashkilot": "“O‘zbekiston” lokomotiv deposi",
+  "hisobot": "Texnik o‘quv mashg‘ulotlari hisoboti",
+  "masul": "TChNUK Maxmudov M.M.",
+  "yaratilgan": "2026-07-15"
+ },
+ "oylar": [
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 57,
+      "tatil": 6,
+      "boshqaSex": 5,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 32,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 37,
+      "fakt": 30,
+      "tatil": 5,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 6,
+      "fakt": 6,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 15,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 40,
+      "fakt": 38,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 24,
+      "fakt": 22,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 44,
+      "fakt": 37,
+      "tatil": 4,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 53,
+      "fakt": 46,
+      "tatil": 7,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 14,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 81,
+      "fakt": 64,
+      "tatil": 6,
+      "boshqaSex": 8,
+      "kasal": 1,
+      "sababsiz": 2
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 16,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 12,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 20,
+      "fakt": 16,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 47,
+      "fakt": 38,
+      "tatil": 6,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 30,
+      "fakt": 26,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 7,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 12,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник-деф.",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 9,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 611,
+     "fakt": 516,
+     "tatil": 61,
+     "boshqaSex": 25,
+     "kasal": 5,
+     "sababsiz": 4
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 36,
+      "fakt": 33,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 3,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 65,
+      "fakt": 53,
+      "tatil": 5,
+      "boshqaSex": 2,
+      "kasal": 4,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 14,
+      "reja": 26,
+      "fakt": 26,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 50,
+     "reja": 127,
+     "fakt": 112,
+     "tatil": 5,
+     "boshqaSex": 2,
+     "kasal": 4,
+     "sababsiz": 4
+    }
+   },
+   "raqam": 1,
+   "nomi": "Yanvar",
+   "jamiSoat": 218
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 51,
+      "tatil": 8,
+      "boshqaSex": 7,
+      "kasal": 1,
+      "sababsiz": 2
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 35,
+      "fakt": 34,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 29,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 5,
+      "fakt": 5,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 19,
+      "fakt": 16,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 13,
+      "tatil": 0,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 20,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 43,
+      "fakt": 34,
+      "tatil": 5,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 13,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 53,
+      "fakt": 45,
+      "tatil": 5,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 14,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 78,
+      "fakt": 65,
+      "tatil": 3,
+      "boshqaSex": 8,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 12,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 13,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 20,
+      "fakt": 16,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 46,
+      "fakt": 38,
+      "tatil": 4,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 30,
+      "fakt": 28,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 9,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 11,
+      "fakt": 11,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник-деф.",
+      "soat": 8,
+      "reja": 7,
+      "fakt": 2,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 568,
+     "fakt": 476,
+     "tatil": 46,
+     "boshqaSex": 37,
+     "kasal": 3,
+     "sababsiz": 6
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 36,
+      "fakt": 33,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 3,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 65,
+      "fakt": 53,
+      "tatil": 5,
+      "boshqaSex": 2,
+      "kasal": 4,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 14,
+      "reja": 26,
+      "fakt": 26,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 50,
+     "reja": 127,
+     "fakt": 112,
+     "tatil": 5,
+     "boshqaSex": 2,
+     "kasal": 4,
+     "sababsiz": 4
+    }
+   },
+   "raqam": 2,
+   "nomi": "Fevral",
+   "jamiSoat": 218
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 65,
+      "fakt": 49,
+      "tatil": 9,
+      "boshqaSex": 6,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 27,
+      "tatil": 4,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 24,
+      "tatil": 7,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 5,
+      "fakt": 4,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 13,
+      "tatil": 0,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 29,
+      "fakt": 21,
+      "tatil": 5,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 20,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 40,
+      "fakt": 34,
+      "tatil": 3,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 10,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 53,
+      "fakt": 43,
+      "tatil": 7,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 13,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 75,
+      "fakt": 54,
+      "tatil": 6,
+      "boshqaSex": 14,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 9,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 28,
+      "fakt": 22,
+      "tatil": 3,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 19,
+      "fakt": 15,
+      "tatil": 4,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 41,
+      "fakt": 32,
+      "tatil": 3,
+      "boshqaSex": 4,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 26,
+      "tatil": 3,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 8,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 12,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 15,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 585,
+     "fakt": 459,
+     "tatil": 63,
+     "boshqaSex": 55,
+     "kasal": 4,
+     "sababsiz": 4
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 41,
+      "fakt": 40,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 66,
+      "fakt": 55,
+      "tatil": 3,
+      "boshqaSex": 6,
+      "kasal": 1,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 15,
+      "reja": 26,
+      "fakt": 26,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 51,
+     "reja": 133,
+     "fakt": 121,
+     "tatil": 3,
+     "boshqaSex": 6,
+     "kasal": 1,
+     "sababsiz": 2
+    }
+   },
+   "raqam": 3,
+   "nomi": "Mart",
+   "jamiSoat": 219
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 64,
+      "fakt": 53,
+      "tatil": 5,
+      "boshqaSex": 4,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 37,
+      "fakt": 27,
+      "tatil": 4,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 26,
+      "tatil": 6,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 5,
+      "fakt": 4,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 13,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 30,
+      "fakt": 26,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 23,
+      "fakt": 19,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 37,
+      "fakt": 31,
+      "tatil": 3,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 29,
+      "tatil": 5,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 13,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 72,
+      "fakt": 55,
+      "tatil": 12,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 12,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 20,
+      "fakt": 17,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 39,
+      "fakt": 34,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 33,
+      "fakt": 26,
+      "tatil": 6,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 6,
+      "tatil": 1,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 10,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 13,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 546,
+     "fakt": 442,
+     "tatil": 65,
+     "boshqaSex": 31,
+     "kasal": 2,
+     "sababsiz": 6
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 28,
+      "fakt": 21,
+      "tatil": 4,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 18,
+      "reja": 49,
+      "fakt": 38,
+      "tatil": 2,
+      "boshqaSex": 4,
+      "kasal": 5,
+      "sababsiz": 0,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 27,
+      "fakt": 23,
+      "tatil": 4,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 50,
+     "reja": 104,
+     "fakt": 82,
+     "tatil": 10,
+     "boshqaSex": 6,
+     "kasal": 6,
+     "sababsiz": 0
+    }
+   },
+   "raqam": 4,
+   "nomi": "Aprel",
+   "jamiSoat": 218
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 64,
+      "fakt": 48,
+      "tatil": 6,
+      "boshqaSex": 9,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 24,
+      "tatil": 8,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 25,
+      "tatil": 4,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 5,
+      "fakt": 3,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 13,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 29,
+      "fakt": 24,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 24,
+      "fakt": 20,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 37,
+      "fakt": 26,
+      "tatil": 6,
+      "boshqaSex": 4,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 12,
+      "tatil": 0,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 35,
+      "fakt": 25,
+      "tatil": 5,
+      "boshqaSex": 3,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 14,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 49,
+      "tatil": 9,
+      "boshqaSex": 10,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 7,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 21,
+      "fakt": 15,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 38,
+      "fakt": 28,
+      "tatil": 7,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 26,
+      "tatil": 3,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 11,
+      "fakt": 5,
+      "tatil": 2,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 11,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 11,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 538,
+     "fakt": 403,
+     "tatil": 73,
+     "boshqaSex": 50,
+     "kasal": 6,
+     "sababsiz": 6
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 26,
+      "fakt": 21,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 2,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 18,
+      "reja": 69,
+      "fakt": 54,
+      "tatil": 9,
+      "boshqaSex": 3,
+      "kasal": 3,
+      "sababsiz": 0,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 24,
+      "fakt": 20,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 50,
+     "reja": 119,
+     "fakt": 95,
+     "tatil": 14,
+     "boshqaSex": 5,
+     "kasal": 5,
+     "sababsiz": 0
+    }
+   },
+   "raqam": 5,
+   "nomi": "May",
+   "jamiSoat": 218
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 61,
+      "fakt": 42,
+      "tatil": 8,
+      "boshqaSex": 10,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 40,
+      "fakt": 30,
+      "tatil": 3,
+      "boshqaSex": 6,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 24,
+      "tatil": 5,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 2,
+      "fakt": 2,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 16,
+      "fakt": 12,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 28,
+      "fakt": 23,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 24,
+      "fakt": 21,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 26,
+      "tatil": 6,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 28,
+      "fakt": 23,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 13,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 48,
+      "tatil": 9,
+      "boshqaSex": 11,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 10,
+      "tatil": 1,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 18,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 39,
+      "fakt": 31,
+      "tatil": 7,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 30,
+      "fakt": 23,
+      "tatil": 4,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 530,
+     "fakt": 403,
+     "tatil": 73,
+     "boshqaSex": 50,
+     "kasal": 2,
+     "sababsiz": 2
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 8,
+      "reja": 28,
+      "fakt": 20,
+      "tatil": 4,
+      "boshqaSex": 3,
+      "kasal": 1,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 69,
+      "fakt": 46,
+      "tatil": 20,
+      "boshqaSex": 0,
+      "kasal": 2,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 14,
+      "reja": 27,
+      "fakt": 23,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 42,
+     "reja": 124,
+     "fakt": 89,
+     "tatil": 27,
+     "boshqaSex": 4,
+     "kasal": 3,
+     "sababsiz": 1
+    }
+   },
+   "raqam": 6,
+   "nomi": "Iyun",
+   "jamiSoat": 210
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 58,
+      "fakt": 48,
+      "tatil": 8,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 40,
+      "fakt": 28,
+      "tatil": 3,
+      "boshqaSex": 8,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 25,
+      "tatil": 6,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 2,
+      "fakt": 2,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 13,
+      "tatil": 4,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 28,
+      "fakt": 21,
+      "tatil": 7,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 24,
+      "fakt": 19,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 2,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 29,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 13,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 33,
+      "fakt": 24,
+      "tatil": 8,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 13,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 39,
+      "tatil": 12,
+      "boshqaSex": 17,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 10,
+      "tatil": 4,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 9,
+      "tatil": 4,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 16,
+      "tatil": 5,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 38,
+      "fakt": 32,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 26,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 532,
+     "fakt": 403,
+     "tatil": 91,
+     "boshqaSex": 29,
+     "kasal": 6,
+     "sababsiz": 3
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 15,
+      "reja": 30,
+      "fakt": 22,
+      "tatil": 5,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 69,
+      "fakt": 40,
+      "tatil": 26,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 27,
+      "fakt": 25,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 51,
+     "reja": 126,
+     "fakt": 87,
+     "tatil": 33,
+     "boshqaSex": 4,
+     "kasal": 1,
+     "sababsiz": 1
+    }
+   },
+   "raqam": 7,
+   "nomi": "Iyul",
+   "jamiSoat": 219
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 58,
+      "fakt": 40,
+      "tatil": 7,
+      "boshqaSex": 9,
+      "kasal": 0,
+      "sababsiz": 2
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 40,
+      "fakt": 24,
+      "tatil": 5,
+      "boshqaSex": 9,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 23,
+      "tatil": 7,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 4,
+      "fakt": 3,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 13,
+      "tatil": 4,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 38,
+      "fakt": 33,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 25,
+      "fakt": 23,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 27,
+      "tatil": 5,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 13,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 34,
+      "fakt": 23,
+      "tatil": 6,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 14,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 48,
+      "tatil": 10,
+      "boshqaSex": 11,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 10,
+      "tatil": 1,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 8,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 23,
+      "fakt": 16,
+      "tatil": 3,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 37,
+      "fakt": 29,
+      "tatil": 7,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 27,
+      "tatil": 2,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 4,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 13,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 549,
+     "fakt": 409,
+     "tatil": 78,
+     "boshqaSex": 56,
+     "kasal": 2,
+     "sababsiz": 4
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 30,
+      "fakt": 23,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 2,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 69,
+      "fakt": 49,
+      "tatil": 16,
+      "boshqaSex": 0,
+      "kasal": 3,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 26,
+      "fakt": 23,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 52,
+     "reja": 125,
+     "fakt": 95,
+     "tatil": 22,
+     "boshqaSex": 2,
+     "kasal": 5,
+     "sababsiz": 1
+    }
+   },
+   "raqam": 8,
+   "nomi": "Avgust",
+   "jamiSoat": 220
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 58,
+      "fakt": 47,
+      "tatil": 4,
+      "boshqaSex": 6,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 35,
+      "fakt": 28,
+      "tatil": 4,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 30,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 3,
+      "fakt": 3,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 14,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 29,
+      "fakt": 22,
+      "tatil": 3,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 23,
+      "fakt": 18,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 26,
+      "tatil": 5,
+      "boshqaSex": 3,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 12,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 34,
+      "fakt": 28,
+      "tatil": 0,
+      "boshqaSex": 6,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 17,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 69,
+      "fakt": 39,
+      "tatil": 8,
+      "boshqaSex": 22,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 10,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 20,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 38,
+      "fakt": 32,
+      "tatil": 6,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 29,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 9,
+      "fakt": 5,
+      "tatil": 1,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 7,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 15,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 160,
+     "reja": 519,
+     "fakt": 412,
+     "tatil": 47,
+     "boshqaSex": 55,
+     "kasal": 2,
+     "sababsiz": 3
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 16,
+      "reja": 28,
+      "fakt": 22,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 60,
+      "fakt": 44,
+      "tatil": 11,
+      "boshqaSex": 2,
+      "kasal": 2,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 26,
+      "fakt": 22,
+      "tatil": 1,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 52,
+     "reja": 114,
+     "fakt": 88,
+     "tatil": 16,
+     "boshqaSex": 6,
+     "kasal": 3,
+     "sababsiz": 1
+    }
+   },
+   "raqam": 9,
+   "nomi": "Sentabr",
+   "jamiSoat": 212
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 58,
+      "fakt": 49,
+      "tatil": 4,
+      "boshqaSex": 3,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 35,
+      "fakt": 27,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 4,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 32,
+      "fakt": 24,
+      "tatil": 2,
+      "boshqaSex": 6,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 4,
+      "fakt": 3,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 13,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 29,
+      "fakt": 25,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 23,
+      "fakt": 18,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 30,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 33,
+      "fakt": 28,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 15,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 56,
+      "fakt": 41,
+      "tatil": 3,
+      "boshqaSex": 9,
+      "kasal": 3,
+      "sababsiz": 0
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 11,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 17,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 38,
+      "fakt": 33,
+      "tatil": 5,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 25,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 5,
+      "tatil": 3,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 10,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 15,
+      "fakt": 14,
+      "tatil": 0,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 515,
+     "fakt": 417,
+     "tatil": 55,
+     "boshqaSex": 31,
+     "kasal": 10,
+     "sababsiz": 2
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 14,
+      "reja": 25,
+      "fakt": 19,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 2,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 60,
+      "fakt": 46,
+      "tatil": 9,
+      "boshqaSex": 2,
+      "kasal": 3,
+      "sababsiz": 0,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 23,
+      "fakt": 22,
+      "tatil": 0,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 50,
+     "reja": 108,
+     "fakt": 87,
+     "tatil": 11,
+     "boshqaSex": 5,
+     "kasal": 5,
+     "sababsiz": 0
+    }
+   },
+   "raqam": 10,
+   "nomi": "Oktabr",
+   "jamiSoat": 218
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 58,
+      "fakt": 44,
+      "tatil": 3,
+      "boshqaSex": 9,
+      "kasal": 2,
+      "sababsiz": 0
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 29,
+      "tatil": 1,
+      "boshqaSex": 6,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 23,
+      "tatil": 3,
+      "boshqaSex": 4,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 4,
+      "fakt": 2,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 13,
+      "tatil": 2,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 29,
+      "fakt": 26,
+      "tatil": 0,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 23,
+      "fakt": 17,
+      "tatil": 2,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 28,
+      "tatil": 3,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 8,
+      "tatil": 1,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 34,
+      "fakt": 26,
+      "tatil": 2,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 16,
+      "tatil": 0,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 53,
+      "fakt": 44,
+      "tatil": 2,
+      "boshqaSex": 6,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 12,
+      "tatil": 0,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 15,
+      "tatil": 0,
+      "boshqaSex": 7,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 39,
+      "fakt": 30,
+      "tatil": 3,
+      "boshqaSex": 5,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 22,
+      "tatil": 4,
+      "boshqaSex": 5,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 4,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 12,
+      "fakt": 12,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 13,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 513,
+     "fakt": 402,
+     "tatil": 31,
+     "boshqaSex": 70,
+     "kasal": 5,
+     "sababsiz": 5
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 14,
+      "reja": 24,
+      "fakt": 21,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 60,
+      "fakt": 50,
+      "tatil": 4,
+      "boshqaSex": 1,
+      "kasal": 5,
+      "sababsiz": 0,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 16,
+      "reja": 23,
+      "fakt": 22,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 50,
+     "reja": 107,
+     "fakt": 93,
+     "tatil": 6,
+     "boshqaSex": 2,
+     "kasal": 6,
+     "sababsiz": 0
+    }
+   },
+   "raqam": 11,
+   "nomi": "Noyabr",
+   "jamiSoat": 218
+  },
+  {
+   "depo": {
+    "qatorlar": [
+     {
+      "sex": "3",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 58,
+      "fakt": 36,
+      "tatil": 2,
+      "boshqaSex": 19,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "6",
+      "predmet": "МВҲТ",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 31,
+      "tatil": 2,
+      "boshqaSex": 3,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "7",
+      "predmet": "КИП",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 26,
+      "tatil": 3,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "8",
+      "predmet": "Автосцеп",
+      "soat": 8,
+      "reja": 4,
+      "fakt": 0,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "9",
+      "predmet": "Автомат",
+      "soat": 8,
+      "reja": 17,
+      "fakt": 15,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "10",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 29,
+      "fakt": 22,
+      "tatil": 5,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 0
+     },
+     {
+      "sex": "11",
+      "predmet": "Эл.машин",
+      "soat": 8,
+      "reja": 22,
+      "fakt": 15,
+      "tatil": 5,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "15",
+      "predmet": "Электровоз",
+      "soat": 8,
+      "reja": 36,
+      "fakt": 28,
+      "tatil": 6,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "19",
+      "predmet": "Эл.аппар",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 10,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "21",
+      "predmet": "Тайёрлов",
+      "soat": 8,
+      "reja": 34,
+      "fakt": 28,
+      "tatil": 2,
+      "boshqaSex": 4,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "22",
+      "predmet": "Аккум.",
+      "soat": 8,
+      "reja": 18,
+      "fakt": 15,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 1
+     },
+     {
+      "sex": "26",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 50,
+      "fakt": 44,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "29",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 14,
+      "fakt": 13,
+      "tatil": 0,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "39",
+      "predmet": "Тепловоз",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 11,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "50",
+      "predmet": "El.ekipaj",
+      "soat": 8,
+      "reja": 21,
+      "fakt": 18,
+      "tatil": 2,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "63",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 37,
+      "fakt": 33,
+      "tatil": 3,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "68",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 31,
+      "fakt": 23,
+      "tatil": 5,
+      "boshqaSex": 1,
+      "kasal": 1,
+      "sababsiz": 1
+     },
+     {
+      "sex": "69",
+      "predmet": "Xitoy el",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 5,
+      "tatil": 1,
+      "boshqaSex": 2,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "47",
+      "predmet": "Электрик",
+      "soat": 8,
+      "reja": 11,
+      "fakt": 11,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "48",
+      "predmet": "Лаборат",
+      "soat": 8,
+      "reja": 8,
+      "fakt": 8,
+      "tatil": 0,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     },
+     {
+      "sex": "-",
+      "predmet": "Техник",
+      "soat": 8,
+      "reja": 13,
+      "fakt": 11,
+      "tatil": 2,
+      "boshqaSex": 0,
+      "kasal": 0,
+      "sababsiz": 0
+     }
+    ],
+    "jami": {
+     "soat": 168,
+     "reja": 504,
+     "fakt": 403,
+     "tatil": 49,
+     "boshqaSex": 45,
+     "kasal": 4,
+     "sababsiz": 3
+    }
+   },
+   "filiallar": {
+    "qatorlar": [
+     {
+      "sex": "64",
+      "soat": 14,
+      "reja": 25,
+      "fakt": 22,
+      "tatil": 1,
+      "boshqaSex": 0,
+      "kasal": 2,
+      "sababsiz": 0,
+      "nomi": "Marokand"
+     },
+     {
+      "sex": "25, 31",
+      "soat": 20,
+      "reja": 60,
+      "fakt": 48,
+      "tatil": 4,
+      "boshqaSex": 2,
+      "kasal": 5,
+      "sababsiz": 1,
+      "nomi": "Xovos"
+     },
+     {
+      "sex": "32",
+      "soat": 14,
+      "reja": 22,
+      "fakt": 20,
+      "tatil": 1,
+      "boshqaSex": 1,
+      "kasal": 0,
+      "sababsiz": 0,
+      "nomi": "Angren"
+     }
+    ],
+    "jami": {
+     "soat": 48,
+     "reja": 107,
+     "fakt": 90,
+     "tatil": 6,
+     "boshqaSex": 3,
+     "kasal": 7,
+     "sababsiz": 1
+    }
+   },
+   "raqam": 12,
+   "nomi": "Dekabr",
+   "jamiSoat": 216
+  }
+ ],
+ "choraklar": [
+  {
+   "qatorlar": [
+    {
+     "korxona": "Asosiy depo",
+     "darsSoat": 504,
+     "reja": 1764,
+     "fakt": 1451,
+     "tatil": 170,
+     "boshqaSex": 117,
+     "kasal": 12,
+     "sababsiz": 14
+    },
+    {
+     "korxona": "Marokand",
+     "darsSoat": 48,
+     "reja": 113,
+     "fakt": 106,
+     "tatil": 0,
+     "boshqaSex": 0,
+     "kasal": 0,
+     "sababsiz": 7
+    },
+    {
+     "korxona": "Xovos",
+     "darsSoat": 60,
+     "reja": 196,
+     "fakt": 161,
+     "tatil": 13,
+     "boshqaSex": 10,
+     "kasal": 9,
+     "sababsiz": 3
+    },
+    {
+     "korxona": "Angren",
+     "darsSoat": 43,
+     "reja": 78,
+     "fakt": 78,
+     "tatil": 0,
+     "boshqaSex": 0,
+     "kasal": 0,
+     "sababsiz": 0
+    }
+   ],
+   "jami": {
+    "korxona": "Jami",
+    "darsSoat": 655,
+    "reja": 2151,
+    "fakt": 1796,
+    "tatil": 183,
+    "boshqaSex": 127,
+    "kasal": 21,
+    "sababsiz": 24
+   },
+   "raqam": 1
+  },
+  {
+   "qatorlar": [
+    {
+     "korxona": "Asosiy depo",
+     "darsSoat": 504,
+     "reja": 1614,
+     "fakt": 1248,
+     "tatil": 211,
+     "boshqaSex": 131,
+     "kasal": 10,
+     "sababsiz": 14
+    },
+    {
+     "korxona": "Marokand",
+     "darsSoat": 40,
+     "reja": 82,
+     "fakt": 62,
+     "tatil": 10,
+     "boshqaSex": 6,
+     "kasal": 4,
+     "sababsiz": 0
+    },
+    {
+     "korxona": "Xovos",
+     "darsSoat": 56,
+     "reja": 187,
+     "fakt": 138,
+     "tatil": 31,
+     "boshqaSex": 7,
+     "kasal": 10,
+     "sababsiz": 1
+    },
+    {
+     "korxona": "Angren",
+     "darsSoat": 46,
+     "reja": 78,
+     "fakt": 66,
+     "tatil": 10,
+     "boshqaSex": 2,
+     "kasal": 0,
+     "sababsiz": 0
+    }
+   ],
+   "jami": {
+    "korxona": "Jami",
+    "darsSoat": 646,
+    "reja": 1961,
+    "fakt": 1514,
+    "tatil": 262,
+    "boshqaSex": 146,
+    "kasal": 24,
+    "sababsiz": 15
+   },
+   "raqam": 2
+  },
+  {
+   "qatorlar": [
+    {
+     "korxona": "Asosiy depo",
+     "darsSoat": 496,
+     "reja": 1600,
+     "fakt": 1224,
+     "tatil": 216,
+     "boshqaSex": 140,
+     "kasal": 10,
+     "sababsiz": 10
+    },
+    {
+     "korxona": "Marokand",
+     "darsSoat": 47,
+     "reja": 88,
+     "fakt": 67,
+     "tatil": 13,
+     "boshqaSex": 5,
+     "kasal": 3,
+     "sababsiz": 0
+    },
+    {
+     "korxona": "Xovos",
+     "darsSoat": 60,
+     "reja": 198,
+     "fakt": 133,
+     "tatil": 53,
+     "boshqaSex": 3,
+     "kasal": 6,
+     "sababsiz": 3
+    },
+    {
+     "korxona": "Angren",
+     "darsSoat": 48,
+     "reja": 79,
+     "fakt": 70,
+     "tatil": 5,
+     "boshqaSex": 4,
+     "kasal": 0,
+     "sababsiz": 0
+    }
+   ],
+   "jami": {
+    "korxona": "Jami",
+    "darsSoat": 651,
+    "reja": 1965,
+    "fakt": 1494,
+    "tatil": 287,
+    "boshqaSex": 152,
+    "kasal": 19,
+    "sababsiz": 13
+   },
+   "raqam": 3
+  },
+  {
+   "qatorlar": [
+    {
+     "korxona": "Asosiy depo",
+     "darsSoat": 504,
+     "reja": 1532,
+     "fakt": 1222,
+     "tatil": 135,
+     "boshqaSex": 146,
+     "kasal": 19,
+     "sababsiz": 10
+    },
+    {
+     "korxona": "Marokand",
+     "darsSoat": 42,
+     "reja": 74,
+     "fakt": 62,
+     "tatil": 4,
+     "boshqaSex": 3,
+     "kasal": 5,
+     "sababsiz": 0
+    },
+    {
+     "korxona": "Xovos",
+     "darsSoat": 60,
+     "reja": 180,
+     "fakt": 144,
+     "tatil": 17,
+     "boshqaSex": 5,
+     "kasal": 13,
+     "sababsiz": 1
+    },
+    {
+     "korxona": "Angren",
+     "darsSoat": 46,
+     "reja": 68,
+     "fakt": 64,
+     "tatil": 2,
+     "boshqaSex": 2,
+     "kasal": 0,
+     "sababsiz": 0
+    }
+   ],
+   "jami": {
+    "korxona": "Jami",
+    "darsSoat": 652,
+    "reja": 1854,
+    "fakt": 1492,
+    "tatil": 158,
+    "boshqaSex": 156,
+    "kasal": 37,
+    "sababsiz": 11
+   },
+   "raqam": 4
+  }
+ ],
+ "yillik": {
+  "qatorlar": [
+   {
+    "korxona": "Asosiy depo",
+    "darsSoat": 2008,
+    "reja": 6510,
+    "fakt": 5145,
+    "tatil": 732,
+    "boshqaSex": 534,
+    "kasal": 51,
+    "sababsiz": 48
+   },
+   {
+    "korxona": "Marokand",
+    "darsSoat": 177,
+    "reja": 357,
+    "fakt": 297,
+    "tatil": 27,
+    "boshqaSex": 14,
+    "kasal": 12,
+    "sababsiz": 7
+   },
+   {
+    "korxona": "Xovos",
+    "darsSoat": 236,
+    "reja": 761,
+    "fakt": 576,
+    "tatil": 114,
+    "boshqaSex": 25,
+    "kasal": 38,
+    "sababsiz": 8
+   },
+   {
+    "korxona": "Angren",
+    "darsSoat": 183,
+    "reja": 303,
+    "fakt": 278,
+    "tatil": 17,
+    "boshqaSex": 8,
+    "kasal": 0,
+    "sababsiz": 0
+   }
+  ],
+  "jami": {
+   "korxona": "Jami",
+   "darsSoat": 2604,
+   "reja": 7931,
+   "fakt": 6296,
+   "tatil": 890,
+   "boshqaSex": 581,
+   "kasal": 101,
+   "sababsiz": 63
+  }
+ }
+}

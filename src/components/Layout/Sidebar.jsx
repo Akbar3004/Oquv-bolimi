@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { LayoutDashboard, BookOpen, GraduationCap, FileBarChart, Users, ChevronLeft, ChevronRight, Shield, LogOut } from 'lucide-react';
+import { LayoutDashboard, BookOpen, GraduationCap, FileBarChart, Users, ChevronLeft, ChevronRight, Shield, LogOut, Wrench } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import { useAuth, ROLES } from '../../contexts/AuthContext';
 import { RoleIcon } from '../ui/RoleIcon';
@@ -10,6 +10,7 @@ const allNavItems = [
     { name: 'Dars', path: '/lessons', icon: <BookOpen size={20} />, permission: 'lessons' },
     { name: 'Imtihon', path: '/exams', icon: <GraduationCap size={20} />, permission: 'exams' },
     { name: 'Hisobotlar', path: '/reports', icon: <FileBarChart size={20} />, permission: 'reports' },
+    { name: 'Texnik hisobot', path: '/texnik-hisobot', icon: <Wrench size={20} />, permission: 'reports' },
     { name: 'Xodimlar', path: '/workers', icon: <Users size={20} />, permission: 'workers' },
     { name: 'Foydalanuvchilar', path: '/users', icon: <Shield size={20} />, permission: 'users' },
 ];

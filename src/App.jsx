@@ -10,6 +10,7 @@ import Dashboard from './pages/Dashboard';
 import Lessons from './pages/Lessons';
 import Exams from './pages/Exams';
 import Reports from './pages/Reports';
+import TexnikHisobot from './pages/TexnikHisobot';
 import Workers from './pages/Workers';
 import AdminUsers from './pages/AdminUsers';
 import LoginPage from './pages/LoginPage';
@@ -50,6 +51,9 @@ function MainApp() {
               } />
               <Route path="/reports" element={
                 <ProtectedRoute permission="reports"><Reports /></ProtectedRoute>
+              } />
+              <Route path="/texnik-hisobot" element={
+                <ProtectedRoute permission="reports"><TexnikHisobot /></ProtectedRoute>
               } />
               <Route path="/workers" element={
                 <ProtectedRoute permission="workers"><Workers /></ProtectedRoute>
