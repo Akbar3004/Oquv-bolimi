@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import InvestmentApp from './investment/InvestmentApp';
 import Header from './components/Layout/Header';
 import Sidebar from './components/Layout/Sidebar';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
@@ -83,6 +84,12 @@ const MOCK_WORKERS = [
 function AppContent() {
   const { currentUser, isLoading, loginByTabel } = useAuth();
   const [authMode, setAuthMode] = useState('login'); // 'login' | 'exam'
+  const location = useLocation();
+
+  // Investitsiya platformasi — mustaqil modul, o'z dizayni va ma'lumotlari bilan
+  if (location.pathname.startsWith('/investment')) {
+    return <InvestmentApp />;
+  }
 
   // Yuklanish holati
   if (isLoading) {
